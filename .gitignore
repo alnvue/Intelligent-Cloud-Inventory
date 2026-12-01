@@ -1,0 +1,22 @@
+# .NET build output
+bin/
+obj/
+*.user
+.vs/
+
+# Node / React
+node_modules/
+dist/
+
+# Secrets - never upload these
+.env
+.env.local
+appsettings.Development.json
+
+# Terraform (AWS)
+.terraform/
+*.tfstate*
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
