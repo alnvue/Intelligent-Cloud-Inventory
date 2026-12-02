@@ -1,0 +1,13 @@
+{
+    "ConnectionStrings" {
+        "Postgres": "Host=localhost;Port=5432;Database=inventory;Username=cii;Password=cii_dev_password",
+        "Mongo": "mongodb//localhost:27017",
+        "Redis": "localhost:6379"
+    },
+    "Mongo": {"Database": "inventory_events" },
+    "Jwt": { "Issuer": "cloud-inventory", "Audience": "cloud-inventory-web", "ExpiresMinutes": 120},
+    "Ebay": {"Environment": "Sandbox", "MarketplaceId": "EBAY_US" },
+    "Cors": { "Origins": [ "https://localhost:5173"] },
+    "Logging": { "LogLevel": { "Default": "Information", "Microsoft.AspNetCore": "Warning" } },
+    "AllowedHosts": "*"
+}
